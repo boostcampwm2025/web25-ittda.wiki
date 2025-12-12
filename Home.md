@@ -57,15 +57,6 @@
 
 👉 [**전체 코딩 컨벤션 보기**](팀-컨벤션)
 
-### 📦 패키지 / 기술 스택
-
-| 영역              | 기술                                   |
-| --------------- | ------------------------------------ |
-| Frontend        | React + Vite + TypeScript            |
-| Backend         | NestJS + TypeScript                  |
-| Package Manager | **pnpm**                             |
-| 공통 도구           | ESLint, Prettier, Husky, lint-staged |
-
 ---
 
 
