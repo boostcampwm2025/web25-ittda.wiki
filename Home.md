@@ -150,5 +150,5 @@
 - 📌 [12월 회의록](12월-회의록)
 - 📌 API 명세(API Spec)
 - 📌 페이지 구조/IA
-- 📌 디자인 가이드(Figma 링크)
+- 📌 [디자인 가이드](https://www.figma.com/design/6VcNOelb7c6mt5rGP0Hv1P/web25-%EA%B7%B8%EB%A3%B9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f&t=h7gGd47SlbU1SpHR-0)
 - 📌 개발 일정 및 역할 분담
