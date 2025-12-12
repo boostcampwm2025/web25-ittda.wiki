@@ -219,7 +219,7 @@ style   코드 포매팅/스타일 변경`
 
 아래 페이지들에서 상세 내용을 확인할 수 있습니다.
 
-- 📌 Ground Rules
+- 📌 [Ground Rules](https://github.com/boostcampwm2025/web25-boostcamp/wiki#-3-%EC%BB%A8%EB%B2%A4%EC%85%98-coding-convention)
 - 📌 [Coding Convention](https://github.com/boostcampwm2025/web25-boostcamp/wiki#-3-%EC%BB%A8%EB%B2%A4%EC%85%98-coding-convention)
 - 📌 Project Idea & Feature Spec
 - 📌 [12월 회의록](12월-회의록)
