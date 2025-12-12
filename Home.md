@@ -61,7 +61,6 @@
 # 🌟 4. 프로젝트 아이디어 소개
 > **파편화된 기록 경험을 ‘위치 기반’으로 하나로 연결하고,  
 > 개인의 기록을 ‘함께 만드는 추억’으로 확장하는 서비스**
----
 
 ## 🔥 핵심 가치 (Core Value)
 
@@ -146,7 +145,7 @@
 아래 페이지들에서 상세 내용을 확인할 수 있습니다.
 
 - 📌 [Ground Rules](팀-문화)
-- 📌 [Coding Convention](https://github.com/boostcampwm2025/web25-boostcamp/wiki#-3-%EC%BB%A8%EB%B2%A4%EC%85%98-coding-convention)
+- 📌 [Team Convention](팀-컨벤션)
 - 📌 Project Idea & Feature Spec
 - 📌 [12월 회의록](12월-회의록)
 - 📌 API 명세(API Spec)
