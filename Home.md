@@ -222,7 +222,7 @@ style   코드 포매팅/스타일 변경`
 - 📌 Ground Rules
 - 📌 Coding Convention
 - 📌 Project Idea & Feature Spec
-- 📌 12월 회의록
+- 📌 [12월 회의록](12월-회의록)
 - 📌 API 명세(API Spec)
 - 📌 페이지 구조/IA
 - 📌 디자인 가이드(Figma 링크)
