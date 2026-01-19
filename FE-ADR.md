@@ -6,7 +6,7 @@
 - [ADR‐002: 게시글 에디터 레이아웃 및 Drag & Drop 관리 방식](https://github.com/boostcampwm2025/web25-ittda/wiki/ADR‐002:-게시글-에디터-레이아웃-및-Drag-&-Drop-관리-방식)
 - [ADR-003: Next.js 기반 PWA 구축 및 사용자 설치 경험 최적화](Next.js-기반-PWA-구축-및-사용자-설치-경험-최적화)
 - [ADR-004: 유저 인증 정보 관리 및 보안 전략 수립](유저-인증-정보-관리-및-보안-전략-수립)
-- [ADR‐005: 그룹 초대 코드 유지 전략](https://github.com/boostcampwm2025/web25-ittda/wiki/ADR%E2%80%90005:-%EA%B7%B8%EB%A3%B9-%EC%B4%88%EB%8C%80-%EC%BD%94%EB%93%9C-%EC%9C%A0%EC%A7%80-%EC%A0%84%EB%9E%B5)
+- [ADR‐005: 그룹 초대 코드 유지 전략](https://github.com/boostcampwm2025/web25-ittda/wiki/ADR‐005:-그룹-초대-코드-유지-전략)
 
 
 <br />
