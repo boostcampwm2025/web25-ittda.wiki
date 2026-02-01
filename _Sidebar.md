@@ -5,7 +5,6 @@
 - [팀원 소개](팀원-소개)
 - [서비스 기획서](기획서)
 - [팀 컨벤션](팀-컨벤션)
-- [기술 스택 선정](기술-스택-선정)
 - [와이어프레임 & 디자인](https://www.figma.com/design/6VcNOelb7c6mt5rGP0Hv1P/web25-%ED%8C%80-%EC%9E%87%EB%8B%A4?node-id=0-1&p=f&t=b8ls8bpJ5jtERqa2-0)
 
 ### 📝 회의록
