@@ -92,7 +92,8 @@
 
 ### 🛠️ 기술 문서
 
-- ⚙️[백엔드 기술 스택 선정](https://github.com/boostcampwm2025/web25-ittda/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95)
+- ⚙️ [백엔드 기술 스택 선정](https://github.com/boostcampwm2025/web25-ittda/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95)
+- ⚙️ [프론트 기술 스택 선정](https://github.com/boostcampwm2025/web25-ittda/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95)
 - 🔌 [API 명세](https://github.com/boostcampwm2025/web25-ittda/wiki/API-%EB%AA%85%EC%84%B8)
 
 
