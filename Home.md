@@ -86,23 +86,20 @@
 ## 🗂️ Wiki 주요 문서 바로가기
 ### 📌 프로젝트 기획 및 설계
 
-📖 [프로젝트 기획](https://github.com/boostcampwm2025/web25-ittda/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-
-🧩 [기능 명세](https://long-cowl-6f3.notion.site/2df18227616c8087af11d948699ed648?source=copy_link)
+- 📖 [프로젝트 기획](https://github.com/boostcampwm2025/web25-ittda/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- 🧩 [기능 명세](https://long-cowl-6f3.notion.site/2df18227616c8087af11d948699ed648?source=copy_link)
 
 
 ### 🛠️ 기술 문서
 
-⚙️ [기술 스택](https://github.com/boostcampwm2025/web25-ittda/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95)
-
-🔌 [API 명세](https://github.com/boostcampwm2025/web25-ittda/wiki/API-%EB%AA%85%EC%84%B8)
+- ⚙️[백엔드 기술 스택 선정](https://github.com/boostcampwm2025/web25-ittda/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95)
+- 🔌 [API 명세](https://github.com/boostcampwm2025/web25-ittda/wiki/API-%EB%AA%85%EC%84%B8)
 
 
 ### 🤝 협업 & 문화
 
-👥 [팀 문화 & 협업 규칙](https://github.com/boostcampwm2025/web25-ittda/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
-
-📐 [팀 컨벤션](https://github.com/boostcampwm2025/web25-ittda/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- 👥 [팀 문화 & 협업 규칙](https://github.com/boostcampwm2025/web25-ittda/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
+- 📐 [팀 컨벤션](https://github.com/boostcampwm2025/web25-ittda/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 
 ## 🧭 이 위키를 읽는 방법
