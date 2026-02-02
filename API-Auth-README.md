@@ -68,6 +68,5 @@ GET /v1/auth/google/callback
 
 POST /v1/auth/refresh
  → accessToken 재발급
-
 </code></pre>
 <!-- notionvc: 6f898c04-a711-49e2-995b-6f3a9694f596 -->
