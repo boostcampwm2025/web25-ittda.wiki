@@ -10,7 +10,6 @@
 
 ```
 POST /v1/auth/guest
-
 ```
 
 - 인증: 필요 없음
@@ -24,14 +23,14 @@ POST /v1/auth/guest
 
 ```json
 {
-"success":true,
-"data":{
-"guest":true,
-"guestSessionId":"gs_abc123",
-"expiresAt":"2026-01-14T12:00:00Z"
-},
-"meta":{},
-"error":null
+	"success":true,
+	"data": {
+		"guest":true,
+		"guestSessionId":"gs_abc123",
+		"expiresAt":"2026-01-14T12:00:00Z"
+	},
+	"meta":{},
+	"error":null
 }
 
 ```
