@@ -22,10 +22,12 @@ ittda 서비스의 API 명세 문서입니다.
 <summary><strong>Auth 모듈 보기</strong></summary>
 
 - [인증 / 세션 모델 설계](API-Auth-README)
-  - Guest Session
-  - OAuth (Google / Kakao)
-  - JWT / Refresh Token
-  - Guest → User 데이터 이관(Merge)
+  - 로그인 이전에도 서비스 이용이 가능해야 한다.
+  - OAuth 로그인(Google / Kakao)을 지원한다.
+  - 로그인 이전 활동 데이터는 로그인 이후 **명시적으로 이관(merge)** 된다.
+  - 인증 모델은 **Guest Session + JWT(User)** 기반이다.
+
+👉 자세한 내용은 auth 모듈 문서 참고.
 
 ### Auth APIs
 
