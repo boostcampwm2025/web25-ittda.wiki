@@ -44,6 +44,52 @@ JSONB 지원: 구조가 유연한 JSON 데이터를 JSONB 형식으로 저장하
 
 ## 결과
 
+### 테이블 구조
+
+post_contributors: 게시물 작성에 참여한 기여자 정보 저장
+
+post_blocks: 게시물 내 블록(문단, 섹션 등) 구성 요소 관리
+
+post_drafts: 작성 중인 게시물의 임시 저장본 관리
+
+media_assets: 업로드된 이미지, 영상, 파일 등의 원본 자산 저장
+
+post_media: 특정 게시물과 연결된 미디어(이미지, 영상 등) 매핑
+
+shares: 게시물 공유 기록 및 공유 대상 관리
+
+group: 그룹(커뮤니티, 모임 등) 기본 정보 저장
+
+group_member: 그룹에 속한 멤버 정보 및 권한 관리
+
+guest-session: 비회원 또는 게스트 사용자의 세션 정보 저장
+
+user: 회원(사용자) 기본 계정 정보 저장
+
+user-month-cover: 사용자의 월별 커버 이미지(프로필 배경 등) 관리
+
+group-month-cover: 그룹의 월별 커버 이미지 관리
+
+### ERD
+
+```mermaid
+erDiagram
+    user ||--o{ post_contributors : contributes
+    user ||--o{ post_drafts : writes
+    user ||--o{ shares : shares
+    user ||--o{ group_member : joins
+    user ||--o{ guest-session : session
+
+    post_drafts ||--o{ post_blocks : contains
+    post_drafts ||--o{ post_media : has
+    post_contributors ||--o{ post_drafts : contributes_to
+
+    media_assets ||--o{ post_media : linked
+
+    group ||--o{ group_member : has
+    group ||--o{ group-month-cover : cover
+    user ||--o{ user-month-cover : cover
+```
 
 posts의 관계도 
 
@@ -183,4 +229,3 @@ users의 관계도
 <!-- notionvc: 2e6f9107-267d-40e3-8a1d-ec2fef2a6a66 --><!--EndFragment-->
 </body>
 </html>
-
