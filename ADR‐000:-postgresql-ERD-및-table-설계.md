@@ -95,10 +95,6 @@ posts의 관계도
 
 <img width="1788" height="1246" alt="image" src="https://github.com/user-attachments/assets/40cb96a8-032f-4db0-963f-d14e54770cfc" />
 
-users의 관계도
-
-<img width="1570" height="1718" alt="image" src="https://github.com/user-attachments/assets/dbd58b72-78f6-4aef-bf9d-33825287cc54" />
-
 ### posts 테이블
 
 <html>
