@@ -10,7 +10,6 @@ User 도메인은 **로그인된 사용자 본인(Me)** 을 기준으로 한 정
 User 도메인은 다음 기능을 책임진다.
 
 - 로그인된 사용자의 **프로필 정보 조회 및 수정**
-- 개인 설정(Settings) 조회 및 수정
 - 사용자 탈퇴 처리
 
 > ❗ User 도메인은 **항상 인증된 사용자만 접근 가능**하며,  
@@ -44,25 +43,18 @@ DELETE /v1/me
 
 ---
 
-## 3. Profile 과 Settings 분리
+## 3. Profile
 User 도메인은 내부적으로 다음 두 개의 개념을 명확히 분리한다.
 
 구분 | 설명
 -- | --
 Profile | 닉네임, 프로필 이미지 등 사용자 정체성 정보
-Settings | 알림, UI 옵션 등 개인 설정 값
 
 이에 따라 API도 명시적으로 분리되어 있다.
 ```
 GET    /v1/me            // 프로필 및 통계 조회
 PATCH  /v1/me            // 프로필 수정
-
-GET    /v1/me/settings   // 개인 설정 조회
-PATCH  /v1/me/settings   // 개인 설정 수정
 ```
-
-> 이는 향후 Settings 도메인을 독립적으로 확장하거나
-> 별도 저장소/서비스로 분리하기 위한 설계이다.
 
 ---
 
@@ -82,8 +74,6 @@ Method | Endpoint | 설명
 --|--|--
 GET | /v1/me | 내 프로필 및 통계 조회
 PATCH | /v1/me | 내 프로필 수정
-GET | /v1/me/settings | 개인 설정 조회
-PATCH | /v1/me/settings | 개인 설정 수정
 DELETE | /v1/me | 회원 탈퇴
 
 > 각 API의 Request / Response / Error 상세는 개별 문서를 참고한다.
