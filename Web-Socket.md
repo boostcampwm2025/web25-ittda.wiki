@@ -119,9 +119,9 @@ LEAVE_DRAFT or disconnect
 ## 7. 이벤트 목록 (Spec)
 > “무슨 이벤트가 있는가”
 
-> 기본적으로 전체적인 흐름은 ws-flow-test.js 파일로 확인 가능함
-> ws-presence-test.js로는 자잘한 이벤트 전송 가능
-> 사용법은 ACCESS_TOKEN={ACCESS_TOKEN} LOCK_KEY=block:{block_id} node backend/scripts/ws-presence-test.js {draft_id}
+> 기본적으로 전체적인 흐름은 ws-flow-test.js 파일로 확인 가능함   
+> ws-presence-test.js로는 자잘한 이벤트 전송 가능  
+> 사용법은 ACCESS_TOKEN={ACCESS_TOKEN} LOCK_KEY=block:{block_id} node backend/scripts/ws-presence-test.js {draft_id}  
 
 ### 개요
 
