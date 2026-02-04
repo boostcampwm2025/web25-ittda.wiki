@@ -45,13 +45,13 @@ X-Guest-Session-Id: gs_abc123
 
 ```json
 {
-"user":{
-"id":"u1",
-"nickname":"동글",
-"profileImageUrl":"...",
-"updatedAt":"..."
-},
-"accessToken":"eyJhbGciOiJIUzI1Ni..."
+  "user":{
+  "id":"u1",
+  "nickname":"동글",
+  "profileImageUrl":"...",
+  "updatedAt":"..."
+  },
+  "accessToken":"eyJhbGciOiJIUzI1Ni..."
 }
 
 ```
