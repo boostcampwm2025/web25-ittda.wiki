@@ -35,6 +35,7 @@ ittda 서비스의 API 명세 문서입니다.
 - [GET /v1/auth/{provider}](API-Auth-Provider)
 - [POST /v1/auth/{provider}/callback](API-Auth-Provider-Callback)
 - [POST /v1/auth/refresh](API-Auth-Refresh)
+- [POST /v1/auth/logout](API-Logout)
 
 </details>
 
