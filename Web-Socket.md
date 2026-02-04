@@ -346,5 +346,37 @@ patch
 
 
 ## 8. 충돌 시나리오 & 해결 전략 ⭐
+> **공동작업이 머릿속에서 안 그려질 때 필요한 부분**
+
+### 시나리오 1: 같은 블록 동시 편집
+- A: `LOCK_GRANTED`
+- B: `LOCK_DENIED`
+- 해결: **의도된 거절, 충돌 아님**
+
+---
+
+### 시나리오 2: Stream 중 세션 종료
+- 서버: `STREAM_ABORTED`
+- 클라이언트:
+    - 임시 값 제거
+    - 마지막 커밋 상태로 롤백
+
+---
+
+### 시나리오 3: 오래된 baseVersion으로 PATCH
+
+- 서버: `PATCH_REJECTED_STALE`
+- 클라이언트:
+    - 스냅샷 재요청
+    - 로컬 변경 폐기 후 재시도
+---
+
+### 시나리오 4: Lock 소유자가 사라짐
+
+- TTL 만료 → `LOCK_EXPIRED`
+- 이후 `LOCK_CHANGED(ownerSessionId=null)`
+    
+
+
 ## 9. 클라이언트 구현 가이드
 ## 10. 테스트 & 디버깅 도구
