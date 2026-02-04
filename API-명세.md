@@ -32,8 +32,8 @@ ittda 서비스의 API 명세 문서입니다.
 ### Auth APIs
 
 - [POST /v1/auth/guest](API-Auth-Guest)
-- [GET /v1/auth/google](API-Auth-Google)
-- [GET /v1/auth/google/callback](API-Auth-Google-Callback)
+- [GET /v1/auth/{provider}](API-Auth-Provider)
+- [GET /v1/auth/{provider}/callback](API-Auth-Provider-Callback)
 - [POST /v1/auth/refresh](API-Auth-Refresh)
 
 </details>
