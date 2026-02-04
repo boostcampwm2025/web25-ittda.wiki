@@ -85,7 +85,37 @@ LEAVE_DRAFT or disconnect
 ---
 
 ## 5. Presence 모델
+> **“누가 여기 있는가”**
+
+### Presence 특징
+- presence TTL: 60초
+- heartbeat으로 lastSeenAt 갱신
+- TTL 만료 시 서버가 세션 정리
+### Presence가 책임지는 것
+- 접속자 목록
+- 세션 교체 감지
+- 유령 세션 제거
+
+---
+
 ## 6. Stream vs Patch (임시값 vs 확정값)
+
+> **이 문서에서 가장 중요한 개념**
+
+### 역할 분리
+
+|구분|Stream|Patch|
+|---|---|---|
+|목적|실시간 미리보기|확정 변경|
+|저장|❌|✅|
+|버전 증가|❌|✅|
+|권한|lock 필요|lock 필요|
+|실패 시|롤백|재시도|
+
+
+
+---
+
 ## 7. 이벤트 목록 (Spec)
 # 공동작성 WS 협업 (Draft)
 
