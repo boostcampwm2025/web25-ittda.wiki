@@ -37,9 +37,53 @@ user (actor)
     - 기존 세션: `SESSION_REPLACED`
     - 룸 전체: `PRESENCE_REPLACED`
 
+---
 
 ## 3. 전체 협업 흐름 (Lifecycle)
+> **클라이언트가 언제 뭘 할 수 있는지 한 번에 이해**
+
+```
+CONNECT
+  ↓
+JOIN_DRAFT
+  ↓
+PRESENCE_SNAPSHOT  ← 세션 준비 완료 기준
+  ↓
+(LOCK / STREAM / PATCH)
+  ↓
+LEAVE_DRAFT or disconnect
+
+```
+
+### 세션 준비 완료 기준
+
+- `PRESENCE_SNAPSHOT` 수신 시점
+- 이 시점 이후에만 LOCK / PATCH 요청 권장
+
+---
+
 ## 4. Lock 모델
+
+> **“누가 확정 권한을 가지는가”**
+
+### Lock 기본 규칙
+
+- lockKey 형식만 허용
+    - `block:{uuid}`
+    - `table:{uuid}`
+    - `block:title`
+- TTL: 30초
+- heartbeat 권장 주기: 10초
+
+### Lock의 역할
+
+- **Patch 권한 제어**
+- Stream은 lock 소유자만 전송 가능
+- Lock은 “편집 중 표시”의 기준
+
+
+---
+
 ## 5. Presence 모델
 ## 6. Stream vs Patch (임시값 vs 확정값)
 ## 7. 이벤트 목록 (Spec)
