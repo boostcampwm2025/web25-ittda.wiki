@@ -55,22 +55,67 @@ Group 관련 리소스는 모두 `/v1/groups/:groupId/...` 형태로 구성된�
 
 ---
 
-## 3. API 범위
+## 3. Group APIs
 
-본 문서(개요)에서는 핵심 API 3개를 우선 정리한다.
+### 3-1. 그룹 목록 / 생성 / 기본 정보
 
-### Group APIs (핵심)
+- [GET /v1/groups](API-Group-List)  
+  내가 속한 그룹 목록 조회
 
 - [POST /v1/groups](API-Group-Create)  
   새 그룹 생성
 
 - [GET /v1/groups/:groupId](API-Group-Get)  
-  그룹 상세 조회
+  그룹 상세 정보 조회
+
+- [PATCH /v1/groups/:groupId](API-Group-Update)  
+  그룹 정보 수정
+
+- [DELETE /v1/groups/:groupId](API-Group-Delete)  
+  그룹 삭제
+
+---
+
+### 3-2. 그룹 커버 이미지 관리
+
+- [GET /v1/groups/:groupId/cover-candidates](API-Group-Cover-Candidates)  
+  그룹 커버 이미지 후보 조회 (월 단위, cursor 기반)
+
+- [PATCH /v1/groups/:groupId/cover](API-Group-Cover-Update)  
+  그룹 커버 이미지 변경
+
+---
+
+### 3-3. 그룹 멤버 관리
+
+- [GET /v1/groups/:groupId/settings](API-Group-Settings)  
+  그룹 설정 및 멤버 리스트 조회
+
+- [DELETE /v1/groups/:groupId/members/:memberId](API-Group-Member-Kick)  
+  그룹 멤버 추방
+
+- [PATCH /v1/groups/:groupId/members/:userId/role](API-Group-Member-Role-Update)  
+  그룹 멤버 권한 변경
+
+---
+
+### 3-4. 그룹 내 나의 설정
+
+- [GET /v1/groups/:groupId/members/me](API-Group-Me-Get)  
+  그룹 내 내 설정 조회
+
+- [PATCH /v1/groups/:groupId/members/me](API-Group-Me-Update)  
+  그룹 내 닉네임 / 프로필 사진 수정
+
+- [GET /v1/groups/:groupId/members/me/role](API-Group-Me-Role)  
+  그룹 내 내 권한 조회
+
+---
+
+### 3-5. 그룹 기록
 
 - [GET /v1/groups/:groupId/records](API-Group-Records)  
   그룹 기록 목록 조회 (RBAC 적용)
-
-> 그룹 관리(멤버/권한/커버 등) API는 별도 섹션으로 확장 가능하다.
 
 ---
 
