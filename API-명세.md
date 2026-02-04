@@ -74,7 +74,6 @@ Group 도메인은 사용자가 그룹을 생성하고,
 
 - [POST /v1/groups](API-Group-Create)
 - [GET /v1/groups/:groupId](API-Group-Get)
-- [GET /v1/groups/:groupId/records](API-Group-Records)
 
 ---
 
