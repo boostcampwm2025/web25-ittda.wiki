@@ -16,6 +16,7 @@
 * **Lock**: 누가 편집 권한을 가지는가
 * **Stream**: 편집 확정 전, 임시로 공유되는 입력
 * **Patch**: Draft version을 변경하는 유일한 수단  
+
 Draft의 단일 진실(source of truth)은 항상 서버에 있다.
 
 ---
