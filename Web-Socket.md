@@ -402,3 +402,13 @@ patch
 > “이걸 어떻게 직접 쏴보는가”
 - `ws-flow-test.js`
 - `ws-presence-test.js`
+
+---
+
+## 11. TODO / 확장포인트
+
+11. TODO / 확장 포인트
+
+* 세션 교체 시 device info 확장
+* Stream payload 압축
+* 모바일 저대역폭 대응
