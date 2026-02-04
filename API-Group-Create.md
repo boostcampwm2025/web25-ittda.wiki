@@ -94,6 +94,7 @@ POST /v1/groups
 |인증 실패|**401 UNAUTHORIZED**|`Unauthorized` (UserGuard 기본 메시지)|
 |Request Body 오류|**400 BAD_REQUEST**|DTO 유효성 검사 오류|
 |그룹 이름 유효성 오류|**400 BAD_REQUEST**|`GROUP_NAME_INVALID`<br/>`닉네임은 2자 이상 10자 이하이어야 합니다.`<br/>`닉네임은 한글, 영문, 숫자, 공백만 허용됩니다.`|
+|유저 유효성 오류|**404 NOT_FOUND**||
 
 > ⚠️ 에러 메시지는 클라이언트 표시용이며,
 > 
