@@ -58,16 +58,46 @@ ittda 서비스의 API 명세 문서입니다.
 ---
 
 ## 👥 그룹 (Groups)
+Group 도메인은 사용자가 그룹을 생성하고,
+그룹 단위로 기록을 공유하며,
+멤버 권한(RBAC)을 기반으로 협업할 수 있도록 한다.
 
 <details>
 <summary><strong>Group 모듈 보기</strong></summary>
 
-- [Group / RBAC 설계](API-Groups-README)
+### 📘 Group 모듈 보기
+- [Group / RBAC 설계](Group-RBAC)
 
-### Group APIs
-- POST /v1/groups
-- GET /v1/groups/:groupId
-- GET /v1/groups/:groupId/records
+---
+
+### 🚀 핵심 API
+
+- [POST /v1/groups](API-Group-Create)
+- [GET /v1/groups/:groupId](API-Group-Get)
+- [GET /v1/groups/:groupId/records](API-Group-Records)
+
+---
+
+### 📂 세부 API 분류
+
+- **그룹 기본 관리**
+  - [GET /v1/groups](API-Group-List)
+  - [PATCH /v1/groups/:groupId](API-Group-Update)
+  - [DELETE /v1/groups/:groupId](API-Group-Delete)
+
+- **그룹 커버 관리**
+  - [GET /v1/groups/:groupId/cover-candidates](API-Group-Cover-Candidates)
+  - [PATCH /v1/groups/:groupId/cover](API-Group-Cover-Update)
+
+- **그룹 멤버 관리**
+  - [GET /v1/groups/:groupId/settings](API-Group-Settings)
+  - [DELETE /v1/groups/:groupId/members/:memberId](API-Group-Member-Kick)
+  - [PATCH /v1/groups/:groupId/members/:userId/role](API-Group-Member-Role-Update)
+
+- **그룹 내 내 설정**
+  - [GET /v1/groups/:groupId/members/me](API-Group-Me-Get)
+  - [PATCH /v1/groups/:groupId/members/me](API-Group-Me-Update)
+  - [GET /v1/groups/:groupId/members/me/role](API-Group-Me-Role)
 
 </details>
 
