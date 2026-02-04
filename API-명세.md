@@ -66,7 +66,7 @@ Group 도메인은 사용자가 그룹을 생성하고,
 <summary><strong>Group 모듈 보기</strong></summary>
 
 ### 📘 Group 모듈 보기
-- [Group / RBAC 설계](Group-RBAC)
+- [Group / RBAC 설계](API-Groups-README)
 
 ---
 
