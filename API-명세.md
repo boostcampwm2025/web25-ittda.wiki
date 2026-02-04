@@ -49,8 +49,9 @@ ittda 서비스의 API 명세 문서입니다.
 - [User 도메인 개요](API-Users-README)
 
 ### User APIs
-- GET /v1/me
-- PATCH /v1/me/profile
+- [GET /v1/me](API-User-Me)  
+- [PATCH /v1/me](API-User-Me-Update)  
+- [DELETE /v1/me](API-User-Me-Delete)  
 
 </details>
 
