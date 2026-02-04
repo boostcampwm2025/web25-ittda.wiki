@@ -24,7 +24,7 @@
 - 🎼 [API 명세(API Spec)](API-명세)
 - 🚦 [ADR](BE-ADR)
 - 🛸 [백엔드 배포](백엔드-배포-가이드-(NCP-+-Docker-Compose-+-Nginx-+-Certbot))
-
+- 🔌 [WebSocket (실시간 협업)](Web-Socket)
 ## 🖥️ 프론트엔드
 - 🪧 [기술 스택 선정](프론트-기술-스택-선정)
 - 🚦 [ADR](FE-ADR)
