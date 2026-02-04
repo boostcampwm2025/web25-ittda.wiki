@@ -14,6 +14,27 @@
 - 편집 권한은 Lock으로 통제한다
 - 버전 불일치는 감지하고 재동기화한다
 ## 2. 세션 & 식별 모델
+> **누가 누구인지, 클라이언트가 무엇을 모르는지**
+
+### 인증 / 식별
+
+- 인증은 **access token 기반**
+- 클라이언트는 **userId를 알 수 없음**
+- 모든 실시간 식별은 **sessionId 기준**
+
+```
+user (actor)
+ ├─ sessionId A (탭1)
+ └─ sessionId B (탭2) → 기존 세션 교체 가능
+```
+
+### 세션 교체
+
+- 동일 actor가 새 세션으로 접속하면
+    - 기존 세션: `SESSION_REPLACED`
+    - 룸 전체: `PRESENCE_REPLACED`
+
+
 ## 3. 전체 협업 흐름 (Lifecycle)
 ## 4. Lock 모델
 ## 5. Presence 모델
