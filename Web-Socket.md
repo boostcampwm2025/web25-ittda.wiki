@@ -375,8 +375,30 @@ patch
 
 - TTL 만료 → `LOCK_EXPIRED`
 - 이후 `LOCK_CHANGED(ownerSessionId=null)`
-    
 
+---
 
 ## 9. 클라이언트 구현 가이드
+
+> **프론트가 가져야 할 사고 모델**
+> 
+
+### 클라이언트 상태 분리
+
+- 확정 상태: `version + snapshot`
+- 임시 상태: `stream`
+- 권한 상태: `lock`
+
+### 구현 규칙
+
+- 편집 가능 여부는 **LOCK_CHANGED만 기준**
+- PATCH는 항상 LOCK_RELEASE 직전에
+- BLOCK_MOVE는 전체 레이아웃 덮어쓰기 가정
+
+---
+
 ## 10. 테스트 & 디버깅 도구
+
+> “이걸 어떻게 직접 쏴보는가”
+- `ws-flow-test.js`
+- `ws-presence-test.js`
