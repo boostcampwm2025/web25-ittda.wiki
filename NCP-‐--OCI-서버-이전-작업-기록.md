@@ -90,4 +90,4 @@ flowchart LR
 
 ## 10. 참고 PR/커밋
 - [guide](https://ienfi.github.io/oracle-freetier/)
-- [#262])https://github.com/boostcampwm2025/web25-ittda/pull/262)
+- [#262](https://github.com/boostcampwm2025/web25-ittda/pull/262)
