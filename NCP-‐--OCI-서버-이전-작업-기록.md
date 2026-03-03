@@ -68,7 +68,7 @@ flowchart LR
         - `/etc/nginx/sites-available`, `nginx.conf`를 타임스탬프 디렉터리로 백업
 
 ## 6. 이전 중 이슈 및 대응
-* OCI ARM 용량 부족 이슈: AMD 인스턴스로 전환
+* ARM 인스턴스 우선 검토: 성능 이점 때문에 ARM을 먼저 시도했으나, 해당 리전에서 ARM 가용 용량 부족으로 생성 실패 -> AMD 인스턴스로 전환
 * 인증서 발급 경로 이슈: `certonly --webroot` 경로로 우회
 * 레지스트리 인증 토큰 1회성 노출: 발급/보관 절차 문서화
 
