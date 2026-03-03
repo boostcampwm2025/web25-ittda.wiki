@@ -89,5 +89,5 @@ flowchart LR
 - Nginx 설정 오류 시 배포 직전 백업본으로 즉시 복구
 
 ## 10. 참고 PR/커밋
-- guide[https://ienfi.github.io/oracle-freetier/]
-- #262[https://github.com/boostcampwm2025/web25-ittda/pull/262]
+- [guide](https://ienfi.github.io/oracle-freetier/)
+- [#262])https://github.com/boostcampwm2025/web25-ittda/pull/262)
