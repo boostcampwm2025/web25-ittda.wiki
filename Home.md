@@ -12,7 +12,8 @@
 ## 🌟 서비스 소개 한 줄 소개
 
 > 사진 메타데이터 기반 **자동 기록**과 **실시간 공동 편집**을 지원하는 그룹 기록 웹 애플리케이션
-<img width="70%" alt="image" src="https://github.com/user-attachments/assets/5ba3f86f-55d2-4c2d-a809-33d18bd0da4f" />
+
+<img width="811" height="395" alt="image" src="https://github.com/user-attachments/assets/6f24e627-2591-4394-84dc-89314034fd70" />
 
 <br />
 
